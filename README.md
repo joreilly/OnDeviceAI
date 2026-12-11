@@ -1,4 +1,4 @@
-![kotlin-version](https://img.shields.io/badge/kotlin-2.4.10-blue?logo=kotlin)
+![kotlin-version](https://img.shields.io/badge/kotlin-2.5.0-blue?logo=kotlin)
 
 Extremely minimal Compose Multiplatform sample that demonstrates use of on-device AI 
 on iOS and Android.  Specifically it uses [Foundation Model Framework](https://developer.apple.com/documentation/FoundationModels) on iOS and [MLKit 
